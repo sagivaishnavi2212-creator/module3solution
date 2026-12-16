@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+
+#header-nav {
+    background-color: #999999;
+    border-radius: 0;
+    border: 2px solid black;
+    margin-bottom: 0;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: black !important;
+}
+
+/* Mobile menu */
+
+#collapsable-nav {
+    background-color: white;
+}
+
+#collapsable-nav a {
+    color: black;
+    font-size: 18px;
+}
+
+#collapsable-nav li {
+    border-bottom: 1px solid black;
+}
+
+/* Page heading */
+
+h1 {
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Main section */
+
+.menu-section {
+    background-color: #999999;
+    padding: 20px;
+    min-height: 1000px;
+    border: 1px solid black;
+}
+
+.menu-section h2 {
+    text-align: center;
+}
