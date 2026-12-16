@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Navigation bar */
+
 
 #header-nav {
     background-color: #999999;
@@ -17,7 +17,6 @@ body {
     color: black !important;
 }
 
-/* Mobile menu */
 
 #collapsable-nav {
     background-color: white;
@@ -32,7 +31,7 @@ body {
     border-bottom: 1px solid black;
 }
 
-/* Page heading */
+
 
 h1 {
     font-weight: bold;
@@ -40,7 +39,7 @@ h1 {
     margin-bottom: 30px;
 }
 
-/* Main section */
+
 
 .menu-section {
     background-color: #999999;
